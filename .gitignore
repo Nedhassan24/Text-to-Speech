@@ -1,0 +1,14 @@
+venv
+commite_dates.txt
+
+# added for clean commits
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.DS_Store
+*.pid
+.env
+.venv/
+venv/
+node_modules/
+commit_dates.txt
